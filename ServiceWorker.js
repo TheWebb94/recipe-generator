@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-Pantry-0.2";
 const contentToCache = [
-    "Build/ed7da5f2d1fe077ec609f2ac1c4bca77.loader.js",
-    "Build/ae64b096ef35c360f0cf96be000bc651.framework.js.unityweb",
-    "Build/8b8249fdf8033ad68c4a90f41bfdb67c.data.unityweb",
-    "Build/faeb08e8511f427642cd69707479d1ce.wasm.unityweb",
+    "Build/PantryDeploy.loader.js",
+    "Build/PantryDeploy.framework.js.unityweb",
+    "Build/PantryDeploy.data.unityweb",
+    "Build/PantryDeploy.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
